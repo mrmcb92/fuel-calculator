@@ -1,170 +1,142 @@
 {
-  "updated": "2026-11-21T13:10:31.000Z",
+  "updated": "2026-11-23T15:34:56.000Z",
   "source": "pretcarburant.ro + peco-online.ro",
   "currency": "RON",
   "prices": {
-    "B95": 9.08,
-    "B98": 10.5,
-    "Diesel": 10.53,
-    "DieselPlus": 9.62,
+    "B95": 9.05,
+    "B98": 10.44,
+    "Diesel": 10.51,
+    "DieselPlus": 9.6,
     "GPL": 4.84
   },
   "nationalAverages": {
-    "B95": 9.08,
-    "B98": 10.5,
-    "Diesel": 10.53,
-    "DieselPlus": 9.62,
+    "B95": 9.05,
+    "B98": 10.44,
+    "Diesel": 10.51,
+    "DieselPlus": 9.6,
     "GPL": 4.84
   },
   "cities": {
     "Bucuresti": {
-      "B95": 9.05,
-      "B98": 10.51,
+      "B95": 8.99,
+      "B98": 10.44,
       "Diesel": 4.78,
-      "DieselPlus": 9.63,
-      "GPL": 10.94
-    },
-    "Timisoara": {
-      "B95": 9.04,
-      "B98": 10.48,
-      "Diesel": 4.85,
-      "DieselPlus": 9.63,
-      "GPL": 10.88
-    },
-    "Arad": {
-      "B95": 9.0,
-      "B98": 10.45,
-      "Diesel": 4.85,
-      "DieselPlus": 9.57,
-      "GPL": 10.88
+      "DieselPlus": 9.59,
+      "GPL": 10.89
     },
     "Constanta": {
-      "B95": 9.05,
-      "B98": 10.51,
+      "B95": 8.99,
+      "B98": 10.44,
       "Diesel": 4.83,
-      "DieselPlus": 9.63,
-      "GPL": 10.91
+      "DieselPlus": 9.59,
+      "GPL": 10.84
     },
     "Craiova": {
-      "B95": 9.05,
-      "B98": 10.51,
+      "B95": 8.99,
+      "B98": 10.44,
       "Diesel": 4.63,
-      "DieselPlus": 9.63,
-      "GPL": 10.91
-    },
-    "Oradea": {
-      "B95": 9.04,
-      "B98": 10.48,
-      "Diesel": 4.84,
-      "DieselPlus": 9.63,
-      "GPL": 10.88
+      "DieselPlus": 9.59,
+      "GPL": 10.84
     },
     "Brasov": {
-      "B95": 9.05,
-      "B98": 10.51,
+      "B95": 8.99,
+      "B98": 10.44,
       "Diesel": 4.81,
-      "DieselPlus": 9.63,
-      "GPL": 10.91
+      "DieselPlus": 9.59,
+      "GPL": 10.84
     },
     "Cluj-Napoca": {
-      "B95": 9.05,
-      "B98": 10.51,
+      "B95": 8.99,
+      "B98": 10.44,
       "Diesel": 4.84,
-      "DieselPlus": 9.63,
-      "GPL": 10.94
+      "DieselPlus": 9.59,
+      "GPL": 10.89
     },
     "Iasi": {
-      "B95": 9.05,
-      "B98": 10.51,
+      "B95": 8.99,
+      "B98": 10.44,
       "Diesel": 4.85,
-      "DieselPlus": 9.63,
-      "GPL": 10.91
+      "DieselPlus": 9.59,
+      "GPL": 10.84
     },
     "Satu Mare": {
-      "B95": 9.05,
-      "B98": 10.51,
+      "B95": 8.99,
+      "B98": 10.44,
       "Diesel": 4.84,
-      "DieselPlus": 9.63,
-      "GPL": 10.94
+      "DieselPlus": 9.59,
+      "GPL": 10.89
     },
     "Ploiesti": {
-      "B95": 9.05,
-      "B98": 10.51,
+      "B95": 8.99,
+      "B98": 10.44,
       "Diesel": 4.73,
-      "DieselPlus": 9.63,
-      "GPL": 11.4
-    },
-    "Sibiu": {
-      "B95": 9.04,
-      "B98": 10.48,
-      "Diesel": 4.84,
-      "DieselPlus": 9.63,
-      "GPL": 10.88
+      "DieselPlus": 9.6,
+      "GPL": 11.37
     },
     "Bacau": {
-      "B95": 9.05,
-      "B98": 10.51,
+      "B95": 8.99,
+      "B98": 10.44,
       "Diesel": 4.84,
-      "DieselPlus": 9.63,
-      "GPL": 10.91
+      "DieselPlus": 9.59,
+      "GPL": 10.84
     },
     "Pitesti": {
-      "B95": 9.05,
-      "B98": 10.51,
+      "B95": 8.99,
+      "B98": 10.44,
       "Diesel": 4.82,
-      "DieselPlus": 9.63,
-      "GPL": 11.4
+      "DieselPlus": 9.6,
+      "GPL": 11.37
     },
     "Buzau": {
-      "B95": 9.05,
-      "B98": 10.51,
+      "B95": 8.99,
+      "B98": 10.44,
       "Diesel": 4.81,
-      "DieselPlus": 9.63,
-      "GPL": 10.94
+      "DieselPlus": 9.59,
+      "GPL": 10.89
     },
     "Baia Mare": {
-      "B95": 9.0,
-      "B98": 10.45,
+      "B95": 8.99,
+      "B98": 10.49,
       "Diesel": 4.85,
-      "DieselPlus": 9.57,
-      "GPL": 10.94
+      "DieselPlus": 9.63,
+      "GPL": 10.89
     },
     "Ramnicu Valcea": {
-      "B95": 9.05,
-      "B98": 10.51,
+      "B95": 8.99,
+      "B98": 10.44,
       "Diesel": 4.83,
-      "DieselPlus": 9.63,
-      "GPL": 10.94
+      "DieselPlus": 9.6,
+      "GPL": 10.89
     },
     "Targoviste": {
-      "B95": 9.0,
-      "B98": 10.45,
+      "B95": 8.99,
+      "B98": 10.44,
       "Diesel": 4.78,
-      "DieselPlus": 9.57,
-      "GPL": 10.91
+      "DieselPlus": 9.59,
+      "GPL": 10.84
     },
     "Braila": {
-      "B95": 9.05,
-      "B98": 10.51,
+      "B95": 8.99,
+      "B98": 10.44,
       "Diesel": 4.82,
-      "DieselPlus": 9.66,
-      "GPL": 10.91
+      "DieselPlus": 9.59,
+      "GPL": 10.84
     },
     "Targu Mures": {
-      "B95": 9.05,
-      "B98": 10.51,
+      "B95": 8.99,
+      "B98": 10.44,
       "Diesel": 4.84,
-      "DieselPlus": 9.63,
-      "GPL": 11.4
+      "DieselPlus": 9.6,
+      "GPL": 11.37
     }
   },
   "networks": {
-    "Petrom": 9.06,
-    "OMV": 9.12,
-    "Rompetrol": 9.05,
+    "Petrom": 9.0,
+    "OMV": 9.06,
+    "Rompetrol": 9.11,
     "MOL": 9.12,
     "Lukoil": 9.05,
-    "Socar": 9.08,
-    "Gazprom": 9.3
+    "Socar": 8.99,
+    "Gazprom": 9.12
   }
 }
