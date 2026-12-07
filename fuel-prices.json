@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-05T13:56:49.000Z",
+  "updated": "2026-12-07T16:33:10.000Z",
   "source": "pretcarburant.ro + peco-online.ro",
   "currency": "RON",
   "prices": {
     "B95": 8.95,
-    "B98": 10.27,
+    "B98": 10.26,
     "Diesel": 10.29,
-    "DieselPlus": 9.56,
+    "DieselPlus": 9.55,
     "GPL": 4.89
   },
   "nationalAverages": {
     "B95": 8.95,
-    "B98": 10.27,
+    "B98": 10.26,
     "Diesel": 10.29,
-    "DieselPlus": 9.56,
+    "DieselPlus": 9.55,
     "GPL": 4.89
   },
   "cities": {
@@ -24,6 +24,20 @@
       "DieselPlus": 9.54,
       "GPL": 10.69
     },
+    "Timisoara": {
+      "B95": 8.92,
+      "B98": 10.23,
+      "Diesel": 4.98,
+      "DieselPlus": 9.52,
+      "GPL": 10.63
+    },
+    "Arad": {
+      "B95": 8.91,
+      "B98": 10.23,
+      "Diesel": 4.98,
+      "DieselPlus": 9.52,
+      "GPL": 10.63
+    },
     "Constanta": {
       "B95": 8.94,
       "B98": 10.26,
@@ -33,21 +47,28 @@
     },
     "Craiova": {
       "B95": 8.92,
-      "B98": 10.26,
+      "B98": 10.2,
       "Diesel": 4.73,
       "DieselPlus": 9.54,
       "GPL": 10.66
     },
+    "Oradea": {
+      "B95": 8.92,
+      "B98": 10.23,
+      "Diesel": 4.84,
+      "DieselPlus": 9.54,
+      "GPL": 10.63
+    },
     "Brasov": {
       "B95": 8.92,
-      "B98": 10.26,
+      "B98": 10.2,
       "Diesel": 4.94,
       "DieselPlus": 9.54,
       "GPL": 10.66
     },
     "Cluj-Napoca": {
       "B95": 8.94,
-      "B98": 10.29,
+      "B98": 10.2,
       "Diesel": 4.84,
       "DieselPlus": 9.54,
       "GPL": 10.69
@@ -73,6 +94,13 @@
       "DieselPlus": 9.64,
       "GPL": 11.35
     },
+    "Sibiu": {
+      "B95": 8.92,
+      "B98": 10.23,
+      "Diesel": 4.84,
+      "DieselPlus": 9.52,
+      "GPL": 10.63
+    },
     "Bacau": {
       "B95": 8.92,
       "B98": 10.26,
@@ -82,21 +110,21 @@
     },
     "Pitesti": {
       "B95": 8.92,
-      "B98": 10.26,
+      "B98": 10.3,
       "Diesel": 4.98,
       "DieselPlus": 9.64,
       "GPL": 11.35
     },
     "Buzau": {
       "B95": 8.92,
-      "B98": 10.26,
+      "B98": 10.29,
       "Diesel": 4.94,
       "DieselPlus": 9.54,
       "GPL": 10.69
     },
     "Baia Mare": {
       "B95": 8.92,
-      "B98": 10.26,
+      "B98": 10.29,
       "Diesel": 4.98,
       "DieselPlus": 9.54,
       "GPL": 10.69
