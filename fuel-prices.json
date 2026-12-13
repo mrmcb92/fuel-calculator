@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-12T20:18:41.000Z",
-  "source": "pretcarburant.ro + peco-online.ro",
+  "updated": "2026-12-13T19:39:49.000Z",
+  "source": "pretcarburant.ro",
   "currency": "RON",
   "prices": {
     "B95": 8.95,
-    "B98": 9.9,
+    "B98": 9.89,
     "Diesel": 9.93,
     "DieselPlus": 9.54,
     "GPL": 4.92
   },
   "nationalAverages": {
     "B95": 8.95,
-    "B98": 9.9,
+    "B98": 9.89,
     "Diesel": 9.93,
     "DieselPlus": 9.54,
     "GPL": 4.92
@@ -23,6 +23,20 @@
       "Diesel": 4.86,
       "DieselPlus": 9.54,
       "GPL": 10.34
+    },
+    "Timisoara": {
+      "B95": 8.92,
+      "B98": 9.87,
+      "Diesel": 4.9,
+      "DieselPlus": 9.52,
+      "GPL": 10.27
+    },
+    "Arad": {
+      "B95": 8.91,
+      "B98": 9.87,
+      "Diesel": 4.9,
+      "DieselPlus": 9.52,
+      "GPL": 10.27
     },
     "Constanta": {
       "B95": 8.92,
@@ -37,6 +51,13 @@
       "Diesel": 4.73,
       "DieselPlus": 9.54,
       "GPL": 10.3
+    },
+    "Oradea": {
+      "B95": 8.92,
+      "B98": 9.87,
+      "Diesel": 4.9,
+      "DieselPlus": 9.54,
+      "GPL": 10.27
     },
     "Brasov": {
       "B95": 8.92,
@@ -72,6 +93,13 @@
       "Diesel": 4.83,
       "DieselPlus": 9.54,
       "GPL": 10.95
+    },
+    "Sibiu": {
+      "B95": 8.92,
+      "B98": 9.87,
+      "Diesel": 4.89,
+      "DieselPlus": 9.52,
+      "GPL": 10.27
     },
     "Bacau": {
       "B95": 8.92,
