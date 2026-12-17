@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16T15:43:48.000Z",
+  "updated": "2026-12-17T11:22:48.000Z",
   "source": "pretcarburant.ro + peco-online.ro",
   "currency": "RON",
   "prices": {
     "B95": 8.95,
     "B98": 10.14,
-    "Diesel": 10.19,
+    "Diesel": 10.18,
     "DieselPlus": 9.54,
     "GPL": 4.92
   },
   "nationalAverages": {
     "B95": 8.95,
     "B98": 10.14,
-    "Diesel": 10.19,
+    "Diesel": 10.18,
     "DieselPlus": 9.54,
     "GPL": 4.92
   },
@@ -71,7 +71,7 @@
       "B98": 10.14,
       "Diesel": 4.83,
       "DieselPlus": 9.54,
-      "GPL": 10.95
+      "GPL": 10.99
     },
     "Bacau": {
       "B95": 8.92,
@@ -85,7 +85,7 @@
       "B98": 10.14,
       "Diesel": 4.87,
       "DieselPlus": 9.54,
-      "GPL": 10.95
+      "GPL": 10.99
     },
     "Buzau": {
       "B95": 8.92,
@@ -127,7 +127,7 @@
       "B98": 10.14,
       "Diesel": 4.89,
       "DieselPlus": 9.54,
-      "GPL": 10.95
+      "GPL": 10.99
     }
   },
   "networks": {
