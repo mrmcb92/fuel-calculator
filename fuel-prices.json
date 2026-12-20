@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-18T10:53:58.000Z",
-  "source": "pretcarburant.ro + peco-online.ro",
+  "source": "pretcarburant.ro",
   "currency": "RON",
   "prices": {
     "B95": 8.95,
@@ -20,7 +20,7 @@
     "Bucuresti": {
       "B95": 8.92,
       "B98": 10.14,
-      "Diesel": 4.86,
+      "Diesel": 4.75,
       "DieselPlus": 9.54,
       "GPL": 10.59
     },
