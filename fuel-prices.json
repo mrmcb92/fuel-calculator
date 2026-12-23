@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-18T10:53:58.000Z",
+  "updated": "2026-12-23T11:56:35.000Z",
   "source": "pretcarburant.ro + peco-online.ro",
   "currency": "RON",
   "prices": {
     "B95": 8.95,
     "B98": 10.14,
     "Diesel": 10.17,
-    "DieselPlus": 9.54,
+    "DieselPlus": 9.55,
     "GPL": 4.92
   },
   "nationalAverages": {
     "B95": 8.95,
     "B98": 10.14,
     "Diesel": 10.17,
-    "DieselPlus": 9.54,
+    "DieselPlus": 9.55,
     "GPL": 4.92
   },
   "cities": {
     "Bucuresti": {
       "B95": 8.92,
       "B98": 10.14,
-      "Diesel": 4.75,
+      "Diesel": 4.86,
       "DieselPlus": 9.54,
       "GPL": 10.59
     },
@@ -34,7 +34,7 @@
     "Craiova": {
       "B95": 8.92,
       "B98": 10.14,
-      "Diesel": 4.73,
+      "Diesel": 4.89,
       "DieselPlus": 9.54,
       "GPL": 10.54
     },
@@ -47,7 +47,7 @@
     },
     "Cluj-Napoca": {
       "B95": 8.92,
-      "B98": 10.14,
+      "B98": 10.15,
       "Diesel": 4.9,
       "DieselPlus": 9.54,
       "GPL": 10.59
@@ -61,16 +61,16 @@
     },
     "Satu Mare": {
       "B95": 8.92,
-      "B98": 10.14,
+      "B98": 10.15,
       "Diesel": 4.9,
       "DieselPlus": 9.54,
       "GPL": 10.69
     },
     "Ploiesti": {
       "B95": 8.92,
-      "B98": 10.14,
-      "Diesel": 4.83,
-      "DieselPlus": 9.54,
+      "B98": 10.15,
+      "Diesel": 4.86,
+      "DieselPlus": 9.59,
       "GPL": 10.99
     },
     "Bacau": {
@@ -84,7 +84,7 @@
       "B95": 8.92,
       "B98": 10.14,
       "Diesel": 4.87,
-      "DieselPlus": 9.54,
+      "DieselPlus": 9.59,
       "GPL": 10.99
     },
     "Buzau": {
@@ -105,7 +105,7 @@
       "B95": 8.92,
       "B98": 10.14,
       "Diesel": 4.88,
-      "DieselPlus": 9.54,
+      "DieselPlus": 9.59,
       "GPL": 10.59
     },
     "Targoviste": {
@@ -124,9 +124,9 @@
     },
     "Targu Mures": {
       "B95": 8.92,
-      "B98": 10.14,
+      "B98": 10.15,
       "Diesel": 4.89,
-      "DieselPlus": 9.54,
+      "DieselPlus": 9.59,
       "GPL": 10.99
     }
   },
