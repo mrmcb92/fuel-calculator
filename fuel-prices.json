@@ -1,84 +1,161 @@
 {
-  "updated": "2026-12-24T12:01:25.000Z",
+  "updated": "2026-12-31T12:49:43.000Z",
   "source": "pretcarburant.ro + peco-online.ro",
   "currency": "RON",
   "prices": {
     "B95": 8.95,
-    "B98": 10.17,
-    "Diesel": 10.17,
-    "DieselPlus": 9.56,
+    "B98": 10.04,
+    "Diesel": 10.08,
+    "DieselPlus": 9.54,
     "GPL": 4.92
   },
   "nationalAverages": {
     "B95": 8.95,
-    "B98": 10.17,
-    "Diesel": 10.17,
-    "DieselPlus": 9.56,
+    "B98": 10.04,
+    "Diesel": 10.08,
+    "DieselPlus": 9.54,
     "GPL": 4.92
   },
   "cities": {
     "Bucuresti": {
-      "B95": 8.92,
-      "B98": 10.14,
-      "Diesel": 4.94,
+      "B95": 8.91,
+      "B98": 10.05,
+      "Diesel": 4.86,
       "DieselPlus": 9.54,
-      "GPL": 10.59
+      "GPL": 10.49
+    },
+    "Timisoara": {
+      "B95": 8.91,
+      "B98": 10.02,
+      "Diesel": 4.9,
+      "DieselPlus": 9.52,
+      "GPL": 10.42
+    },
+    "Arad": {
+      "B95": 8.91,
+      "B98": 10.02,
+      "Diesel": 4.9,
+      "DieselPlus": 9.52,
+      "GPL": 10.42
     },
     "Constanta": {
-      "B95": 8.94,
-      "B98": 10.14,
-      "Diesel": 4.96,
+      "B95": 8.91,
+      "B98": 10.05,
+      "Diesel": 4.88,
       "DieselPlus": 9.54,
-      "GPL": 10.54
+      "GPL": 10.45
+    },
+    "Craiova": {
+      "B95": 8.91,
+      "B98": 10.05,
+      "Diesel": 4.73,
+      "DieselPlus": 9.54,
+      "GPL": 10.45
+    },
+    "Oradea": {
+      "B95": 8.91,
+      "B98": 10.02,
+      "Diesel": 4.9,
+      "DieselPlus": 9.54,
+      "GPL": 10.42
     },
     "Brasov": {
-      "B95": 8.92,
-      "B98": 10.14,
-      "Diesel": 4.94,
+      "B95": 8.91,
+      "B98": 10.05,
+      "Diesel": 4.86,
       "DieselPlus": 9.54,
-      "GPL": 10.54
+      "GPL": 10.45
     },
     "Cluj-Napoca": {
-      "B95": 8.94,
-      "B98": 10.19,
-      "Diesel": 4.94,
+      "B95": 8.91,
+      "B98": 10.05,
+      "Diesel": 4.9,
       "DieselPlus": 9.54,
-      "GPL": 10.59
+      "GPL": 10.49
+    },
+    "Iasi": {
+      "B95": 8.91,
+      "B98": 10.05,
+      "Diesel": 4.9,
+      "DieselPlus": 9.54,
+      "GPL": 10.45
     },
     "Satu Mare": {
-      "B95": 8.94,
-      "B98": 10.2,
-      "Diesel": 4.94,
+      "B95": 8.91,
+      "B98": 10.05,
+      "Diesel": 4.9,
       "DieselPlus": 9.54,
-      "GPL": 10.69
+      "GPL": 10.49
     },
     "Ploiesti": {
-      "B95": 8.99,
-      "B98": 10.2,
-      "Diesel": 4.96,
-      "DieselPlus": 9.64,
-      "GPL": 11.32
+      "B95": 8.91,
+      "B98": 10.05,
+      "Diesel": 4.83,
+      "DieselPlus": 9.54,
+      "GPL": 10.9
+    },
+    "Sibiu": {
+      "B95": 8.91,
+      "B98": 10.02,
+      "Diesel": 4.89,
+      "DieselPlus": 9.52,
+      "GPL": 10.42
     },
     "Bacau": {
-      "B95": 8.92,
-      "B98": 10.14,
-      "Diesel": 4.97,
+      "B95": 8.91,
+      "B98": 10.05,
+      "Diesel": 4.89,
       "DieselPlus": 9.54,
-      "GPL": 10.54
+      "GPL": 10.45
+    },
+    "Pitesti": {
+      "B95": 8.91,
+      "B98": 10.05,
+      "Diesel": 4.87,
+      "DieselPlus": 9.54,
+      "GPL": 10.9
     },
     "Buzau": {
-      "B95": 8.92,
-      "B98": 10.14,
-      "Diesel": 4.94,
+      "B95": 8.91,
+      "B98": 10.05,
+      "Diesel": 4.86,
       "DieselPlus": 9.54,
-      "GPL": 10.59
+      "GPL": 10.49
+    },
+    "Baia Mare": {
+      "B95": 8.91,
+      "B98": 10.05,
+      "Diesel": 4.9,
+      "DieselPlus": 9.54,
+      "GPL": 10.49
+    },
+    "Ramnicu Valcea": {
+      "B95": 8.91,
+      "B98": 10.05,
+      "Diesel": 4.88,
+      "DieselPlus": 9.54,
+      "GPL": 10.49
+    },
+    "Targoviste": {
+      "B95": 8.91,
+      "B98": 10.05,
+      "Diesel": 4.86,
+      "DieselPlus": 9.54,
+      "GPL": 10.45
+    },
+    "Braila": {
+      "B95": 8.91,
+      "B98": 10.05,
+      "Diesel": 4.87,
+      "DieselPlus": 9.54,
+      "GPL": 10.45
     },
     "Targu Mures": {
-      "B95": 8.99,
-      "B98": 10.2,
-      "Diesel": 4.97,
-      "DieselPlus": 9.64,
-      "GPL": 11.32
+      "B95": 8.91,
+      "B98": 10.05,
+      "Diesel": 4.89,
+      "DieselPlus": 9.54,
+      "GPL": 10.9
     }
   },
   "networks": {
@@ -86,7 +163,7 @@
     "OMV": 8.99,
     "Rompetrol": 8.98,
     "MOL": 8.99,
-    "Lukoil": 8.92,
+    "Lukoil": 8.91,
     "Socar": 8.94,
     "Gazprom": 8.99
   }
